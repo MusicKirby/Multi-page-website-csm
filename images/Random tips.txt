@@ -1,0 +1,9 @@
+
+2. float: right (Best for wrapping text around an image)
+
+If you are writing an article or blog post and want paragraph text to wrap neatly around the left side of the image, use float.
+html
+<img src="image.jpg" alt="Description" style="float: right; margin-left: 15px;">
+<p>Your text goes here and will automatically wrap around the left side of the image.</p>
+Use code with caution.
+• Tip: Add margin-left (and margin-bottom) so the text doesn't touch the edge of your image. If a following section gets pulled up beside the image, add clear: both; to that next section's CSS.
