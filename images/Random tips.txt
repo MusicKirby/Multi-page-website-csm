@@ -7,3 +7,29 @@ html
 <p>Your text goes here and will automatically wrap around the left side of the image.</p>
 Use code with caution.
 • Tip: Add margin-left (and margin-bottom) so the text doesn't touch the edge of your image. If a following section gets pulled up beside the image, add clear: both; to that next section's CSS.
+
+
+The best method depends on how your website is built:
+
+1. Plain HTML & CSS (JavaScript Fetch)
+
+If you are building a static site with pure HTML files and no backend server, use a small JavaScript snippet to load a shared navbar.html file into every page.
+1. Create navbar.html: Put only your navigation code inside this file.html
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+Use code with caution.
+2. Add a placeholder and script to every page: Place an empty container and a fetch() script right inside the <body> of your pages.html
+<div id="navbar-placeholder"></div>
+
+<script>
+  fetch('navbar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('navbar-placeholder').innerHTML = data;
+    });
+</script>
+Use code with caution.
+(Note: Because browsers block fetch() on local file:// URLs for security, test this using a local server like the VS Code Live Server extension.)
