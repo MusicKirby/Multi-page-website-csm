@@ -1,0 +1,16 @@
+body {
+    background-color: #dba763
+}
+h1,h3,p {
+    text-align: left;
+    font-family: comforta;
+    color: #ffffffff;
+    font-size: 15px;
+}
+.denjipicture {
+    float: right;
+    width: 250px;
+    margin: 10px 0 10px 20px;
+    border-radius: 10px;
+}
+<img class="denjipicture" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpbKMZDK3__G0DfUbNO84mT9-riyGhxlx755sE7FkeRQ&s=10">
