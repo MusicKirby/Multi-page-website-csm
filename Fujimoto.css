@@ -1,0 +1,18 @@
+html,
+body {
+    background-color: #7393B3;
+}
+
+h1,
+h2,
+p{
+    font-family: Oswald;
+    color: #000000;
+    text-align: left;
+}
+.Fujimoto{
+    float: right;
+    width: 250px;
+    margin: 10px 0 10px 20px;
+    border-radius: 10px;
+}
