@@ -22,3 +22,8 @@ p {
     margin: 10px 0 10px 20px;
     border-radius: 10px;
 }
+header {
+    background-color: #E1DCD8;
+    text-align: center;
+    Padding: 10px;
+}

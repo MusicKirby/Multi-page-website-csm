@@ -17,3 +17,8 @@ p{
     border-radius: 10px;
     float: right;
 }
+header {
+    background-color: #343837;
+    text-align: center;
+    Padding: 10px;
+}
